@@ -1,0 +1,55 @@
+{
+  "currency": "USD",
+  "billingNote": "Quarterly billing is 15% less than paying monthly for three months. Prices shown are per month. No setup fee in year one.",
+  "tiers": [
+    {
+      "id": "starter",
+      "name": "Starter",
+      "tagline": "For brands building their first real audience.",
+      "monthly": 1450,
+      "quarterlyPerMonth": 1233,
+      "features": [
+        "2 channels managed end to end",
+        "12 posts per month, designed + written",
+        "Monthly performance report",
+        "Community replies within 1 business day",
+        "Quarterly strategy review"
+      ],
+      "cta": "Start with Starter"
+    },
+    {
+      "id": "growth",
+      "name": "Growth",
+      "tagline": "For brands ready to turn reach into revenue.",
+      "monthly": 2900,
+      "quarterlyPerMonth": 2465,
+      "featured": true,
+      "features": [
+        "Up to 4 channels managed end to end",
+        "24 posts + 4 short videos per month",
+        "Paid social management (ad spend excluded)",
+        "Weekly creative testing sprint",
+        "Founder/creator content coaching",
+        "Dashboard you can actually read"
+      ],
+      "cta": "Scale with Growth"
+    },
+    {
+      "id": "studio",
+      "name": "Studio",
+      "tagline": "A full team for launches and category leadership.",
+      "monthly": 5400,
+      "quarterlyPerMonth": 4590,
+      "features": [
+        "Unlimited channels, one system",
+        "Full production: photo, film, motion",
+        "Launch + creator seeding programmes",
+        "Always-on community (7 days)",
+        "Dedicated strategist + Slack channel",
+        "Quarterly brand summit"
+      ],
+      "cta": "Book a Studio call"
+    }
+  ],
+  "faqPricingNote": "All plans are month-to-month after the first term. Pause once per year with 7 days' notice."
+}

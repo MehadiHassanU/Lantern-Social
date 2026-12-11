@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "strategy",
+      "title": "Social Strategy",
+      "number": "01",
+      "summary": "Audience, channels, and the one story worth repeating — mapped to revenue, not vanity metrics.",
+      "deliverables": ["Audience & competitor audit", "Channel plan", "90-day content roadmap"]
+    },
+    {
+      "id": "content",
+      "title": "Content Production",
+      "number": "02",
+      "summary": "Photo, film, and motion made for feeds: shot on real locations, cut for sound-on and sound-off both.",
+      "deliverables": ["Short-form video", "Editorial photography", "Motion & design system"]
+    },
+    {
+      "id": "creators",
+      "title": "Creator Programmes",
+      "number": "03",
+      "summary": "Mid-size creators who actually move product, briefed tightly and paid fairly, measured honestly.",
+      "deliverables": ["Seeding & gifting", "Paid partnerships", "Usage-ready assets"]
+    },
+    {
+      "id": "paid",
+      "title": "Paid Social",
+      "number": "04",
+      "summary": "Spend follows proof. We scale only creative that already earned attention organically.",
+      "deliverables": ["Campaign structure", "Weekly creative testing", "Landing-page alignment"]
+    },
+    {
+      "id": "community",
+      "title": "Community & Lifecycle",
+      "number": "05",
+      "summary": "Comments answered like humans, DMs that convert without feeling like bots, loyalty that compounds.",
+      "deliverables": ["Daily community management", "DM funnels with consent", "Subscriber programmes"]
+    },
+    {
+      "id": "analytics",
+      "title": "Measurement",
+      "number": "06",
+      "summary": "One dashboard, plain language, decisions attached. If a number doesn't change a decision, we cut it.",
+      "deliverables": ["Live dashboard", "Monthly readout", "Experiment backlog"]
+    }
+  ],
+  "process": [
+    { "step": "Listen", "summary": "Two weeks inside your accounts, comments, and support queues. We find the language your buyers already use." },
+    { "step": "Map", "summary": "One repeatable story, three channels maximum to start, and the metrics that will kill or scale each idea." },
+    { "step": "Make", "summary": "Production sprints built around your team — founder phone clips to full shoots — shipped on a calendar you can see." },
+    { "step": "Measure", "summary": "Weekly tests, monthly readouts. Winners graduate to paid; losers get killed kindly and quickly." }
+  ],
+  "stats": [
+    { "value": 142, "suffix": "+", "label": "brands grown since 2019" },
+    { "value": 38, "suffix": "M", "label": "organic reach in the last year" },
+    { "value": 91, "suffix": "%", "label": "of clients renew after year one" },
+    { "value": 7, "suffix": "", "label": "countries, one studio team" }
+  ]
+}

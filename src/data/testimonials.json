@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "t1",
+      "quote": "Lantern stopped treating our feed like a billboard and started running it like a product. Within a quarter we had a launch system we could repeat without heroics.",
+      "name": "Maya Chen",
+      "role": "Founder, Atelier Noir",
+      "metric": "Sold out in 41 hours"
+    },
+    {
+      "id": "t2",
+      "quote": "Fourteen locations, one voice, zero chaos. The calendar system alone paid for the engagement — everything after that was growth.",
+      "name": "Daniel Okafor",
+      "role": "Marketing Director, Ember & Oak",
+      "metric": "+47% weekday bookings"
+    },
+    {
+      "id": "t3",
+      "quote": "They convinced me to film on my phone at 6am. I thought they were wrong. Trial signups doubled, so now I just show up and they handle the rest.",
+      "name": "Sara Lindqvist",
+      "role": "Founder & Head Coach, PulseFit",
+      "metric": "Trial signups +89%"
+    },
+    {
+      "id": "t4",
+      "quote": "Engineers ignore marketing. They don't ignore honest teardowns. Lantern understood our buyers better than most agencies understand their own category.",
+      "name": "Tomás Rivera",
+      "role": "VP Growth, Northbeam",
+      "metric": "$1.4M attributed pipeline"
+    },
+    {
+      "id": "t5",
+      "quote": "Returns were our silent margin killer. The shade-finder turned a support problem into our best-converting funnel — and happier customers.",
+      "name": "Priya Nair",
+      "role": "Head of E-commerce, Velvet Rose",
+      "metric": "Returns 31% → 24%"
+    },
+    {
+      "id": "t6",
+      "quote": "I have fired three agencies. The difference with Lantern is receipts: every claim has a dashboard behind it, every dashboard has a decision attached.",
+      "name": "Jonas Weber",
+      "role": "Owner, Solstice Coffee",
+      "metric": "Churn 8.1% → 5.4%"
+    }
+  ]
+}
